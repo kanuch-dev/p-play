@@ -1,0 +1,30 @@
+name: PPlay
+options:
+  bundleIdPrefix: com.personal
+  deploymentTarget:
+    iOS: "18.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+targets:
+  PPlay:
+    type: application
+    platform: iOS
+    sources:
+      - path: PPlay
+    settings:
+      base:
+        PRODUCT_NAME: PPlay
+        PRODUCT_MODULE_NAME: PPlay
+        PRODUCT_BUNDLE_IDENTIFIER: com.personal.pplay
+        INFOPLIST_FILE: PPlay/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_ENTITLEMENTS: PPlay/PPlay.entitlements
+        CODE_SIGN_STYLE: Automatic
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        DEVELOPMENT_TEAM: ""
